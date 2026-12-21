@@ -1,0 +1,43 @@
+baseURL = 'https://yourusername.github.io/'
+locale = 'zh-cn'
+title = "Wiz's Blog"
+theme = 'PaperMod'
+
+hasCJKLanguage = true
+
+[params]
+  author = "Weijia"
+  description = "Notes on Computer Science and Life"
+
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowToc = true
+  TocOpen = false
+
+[params.homeInfoParams]
+  Title = "Hi, I'm Weijia Zhao 👋"
+  Content = "记录 Computer Science、Machine Learning 和生活。"
+
+[[menu.main]]
+  name = "CS231n"
+  url = "/cs231n/"
+  weight = 7
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 5
+
+[[menu.main]]
+  name = "Tags"
+  url = "/tags/"
+  weight = 10
+
+[[menu.main]]
+  name = "Categories"
+  url = "/categories/"
+  weight = 15
