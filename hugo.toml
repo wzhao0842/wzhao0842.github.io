@@ -41,3 +41,10 @@ hasCJKLanguage = true
   name = "Categories"
   url = "/categories/"
   weight = 15
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+  block = [['$$', '$$']]
+  inline = [['$', '$']]

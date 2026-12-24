@@ -11,3 +11,5 @@ title = 'Softmax函数和gradient'
 5. loss = -log(softmax[y[i]])
 
 5: -softmax()
+
+np.reshape
