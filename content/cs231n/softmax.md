@@ -3,6 +3,7 @@ date = '2026-12-21T16:14:43-08:00'
 draft = false
 tags = ['softmax', 'loss', '求radients','linear classifier']
 title = 'Softmax函数，loss，和gradients'
+math = true
 +++
 <!-- 
 1. [raw scores: c1, c2 .. cc]
