@@ -83,8 +83,7 @@ $$
 
 $$
 \boxed{
-\frac{\partial L}{\partial W_i}
-=
+\frac{\partial L}{\partial W_i} =
 \begin{cases}
 X^T(S_i-1), & i=y_i\\
 X^TS_i, & i\neq y_i
@@ -131,8 +130,7 @@ $$
 
 $$
 \boxed{
-\frac{\partial L_t}{\partial W_i}
-=
+\frac{\partial L_t}{\partial W_i} =
 \begin{cases}
 X^T(S_{t, i}-1), & i=y_{t, i}\\
 X^TS_{t, i}, & i\neq y_{t, i}
